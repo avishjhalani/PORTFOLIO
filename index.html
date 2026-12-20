@@ -1,649 +1,963 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en" class="scroll-smooth dark"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Avish Jhalani | Portfolio</title>
-  <meta name="description" content="Portfolio of Avish Jhalani, Software Engineering Intern and Full-Stack Developer specializing in React, Node.js, NestJS, and Cloud technologies.">
-  
-  <!-- Favicon -->
+  <title>Avish Jhalani — Software Engineer Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="alternate icon" href="favicon.ico">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="798359d79d428273===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ink': '#16161A',
+        'paper': '#F7F6F2',
+        'vermilion': '#D9381E',
+        'success': '#0F766E',
+        'light-primary': '#B51D04',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9381E',
+        'light-on-primary-container': '#FFFCFF',
+        'light-secondary': '#9F402E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD8771',
+        'light-on-secondary-container': '#732012',
+        'light-tertiary': '#005FA2',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0078CB',
+        'light-on-tertiary-container': '#FEFDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FAF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FAF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F4F0',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#E9E8E4',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FFDAD3',
+        'light-on-surface-variant': '#5B403B',
+        'light-outline': '#907069',
+        'light-outline-variant': '#E4BEB6',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F1ED',
+        'light-inverse-primary': '#FFB4A6',
+        'dark-primary': '#FFB4A6',
+        'dark-on-primary': '#660900',
+        'dark-primary-container': '#D9381E',
+        'dark-on-primary-container': '#FFFCFF',
+        'dark-secondary': '#FFB4A6',
+        'dark-on-secondary': '#611206',
+        'dark-secondary-container': '#80291A',
+        'dark-on-secondary-container': '#FF9A87',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0078CB',
+        'dark-on-tertiary-container': '#FEFDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383937',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#5B403B',
+        'dark-on-surface-variant': '#E4BEB6',
+        'dark-outline': '#AB8982',
+        'dark-outline-variant': '#5B403B',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#B82007',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .brutal-shadow { box-shadow: 4px 4px 0px #D9381E; }
+    .brutal-shadow-sm { box-shadow: 3px 3px 0px #D9381E; }
+    .brutal-interactive {
+      box-shadow: 4px 4px 0px #D9381E;
+      transition: transform 120ms cubic-bezier(0.2, 0, 0, 1), box-shadow 120ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .brutal-interactive:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px #D9381E;
+    }
+    .brutal-interactive:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0px #D9381E;
+    }
+    .paper-grid-bg {
+      background-image: linear-gradient(to right, rgba(227, 226, 223, 0.05) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(227, 226, 223, 0.05) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
 </head>
-<body>
+<body class="bg-dark-surface text-dark-on-surface min-h-screen paper-grid-bg antialiased">
 
-  <!-- Custom Cursor & Trail -->
-  <div class="custom-cursor" id="customCursor"></div>
-  <div class="custom-cursor-trail" id="customCursorTrail"></div>
-
-  <!-- Fullscreen Particle Background -->
-  <canvas id="particleCanvas"></canvas>
-
-  <!-- Scroll Progress Bar -->
-  <div id="scrollProgressBar"></div>
-
-  <!-- Header / Navigation -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#" class="nav-logo">AJ<span class="pulse">.</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#hero" class="nav-link active">Home</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
-      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <header class="hero-section" id="hero">
-    <div class="hero-container">
-      <div class="hero-content">
-        <div class="badge-container">
-          <span class="hero-badge"><span class="dot-blink"></span> Open to Roles</span>
-        </div>
-        <h1 class="hero-title">
-          Hi, I'm <br>
-          <span class="text-gradient scramble-text" data-value="Avish Jhalani">Avish Jhalani</span>
-        </h1>
-        <h2 class="hero-subtitle">
-          <span id="typed-text"></span><span class="typed-cursor">|</span>
-        </h2>
-        <p class="hero-description">
-          A passionate Software Engineer crafting high-performance backend systems, real-time web applications, and AI-driven developer tooling. Experienced in Node.js, NestJS, and Data Science.
-        </p>
-        
-        <div class="hero-ctas">
-          <a href="#projects" class="btn btn-primary magnetic">
-            <span>View Projects</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <a href="#contact" class="btn btn-secondary magnetic">
-            <span>Let's Talk</span>
-          </a>
-        </div>
-
-        <div class="social-links">
-          <a href="https://github.com/avishjhalani" target="_blank" class="social-icon magnetic" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://linkedin.com/in/avishjhalani" target="_blank" class="social-icon magnetic" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="mailto:avishjhalani20@gmail.com" class="social-icon magnetic" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
-          <a href="https://leetcode.com/u/avishjhalani/" target="_blank" class="social-icon magnetic" aria-label="LeetCode" title="LeetCode"><i class="fa-solid fa-code"></i></a>
-          <a href="https://codeforces.com/profile/avishjhalani" target="_blank" class="social-icon magnetic" aria-label="Codeforces" title="Codeforces"><i class="fa-solid fa-cubes"></i></a>
-        </div>
-      </div>
-      
-      <div class="hero-visual">
-        <div class="avatar-orbit">
-          <div class="orbit-ring ring-1"></div>
-          <div class="orbit-ring ring-2"></div>
-          <div class="orbit-ring ring-3"></div>
-          <div class="avatar-card">
-            <div class="avatar-info">
-              <span class="avatar-name">AJ_SYSTEM_ONLINE</span>
-              <span class="avatar-status">CPU Temp: Stable</span>
-            </div>
-            <div class="code-terminal">
-              <div class="terminal-header">
-                <span class="term-dot close"></span>
-                <span class="term-dot shrink"></span>
-                <span class="term-dot expand"></span>
-              </div>
-              <div class="terminal-body">
-                <p><span class="keyword">const</span> developer = {</p>
-                <p>&nbsp;&nbsp;name: <span class="string">"Avish Jhalani"</span>,</p>
-                <p>&nbsp;&nbsp;skills: [<span class="string">"JS"</span>, <span class="string">"Python"</span>, <span class="string">"C++"</span>],</p>
-                <p>&nbsp;&nbsp;passion: <span class="string">"Building APIs & AI tools"</span>,</p>
-                <p>&nbsp;&nbsp;status: <span class="string">"Ready to Code"</span></p>
-                <p>};</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <div class="scroll-indicator">
-      <a href="#about" aria-label="Scroll Down">
-        <div class="mouse">
-          <div class="wheel"></div>
-        </div>
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-dark-surface border-b-2 border-dark-outline">
+    <nav class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="#hero" class="flex items-center gap-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">AJ</span>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-primary">.</span>
       </a>
-    </div>
+
+      <ul class="flex items-center gap-gutter-xl">
+        <li><a href="#projects" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">Projects</a></li>
+        <li><a href="#experience" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">Experience</a></li>
+        <li><a href="#skills" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">Skills</a></li>
+        <li><a href="#assistant" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">AI Bot</a></li>
+        <li><a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: button-with-icon -->
+        <button id="navAskAiBtn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm bg-dark-primary text-dark-on-primary border-2 border-dark-outline rounded brutal-shadow-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_toy</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Ask AJ Assistant</span>
+        </button>
+      </div>
+    </nav>
   </header>
 
-  <!-- About / Stats Section -->
-  <section class="about-section" id="about">
-    <div class="section-container">
-      <div class="section-header center">
-        <h2 class="section-title scramble-text" data-value="About Me">About Me</h2>
-        <div class="section-underline"></div>
-      </div>
+  <main class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-section">
 
-      <div class="about-grid">
-        <div class="about-text-column">
-          <h3>Computer Science Undergraduate & Engineer</h3>
-          <p>
-            I am a B.Tech Computer Science student at <strong>JECRC University, Jaipur</strong> (Class of 2026, CGPA: 8.7). I specialize in designing scalable APIs, database systems, and robust full-stack applications.
-          </p>
-          <p>
-            My journey includes internships and project building where I solved real-world engineering issues, such as optimizing API response latency, designing Redis-backed job queues, and implementing secure user authentication layers. When I'm not writing server logic, I focus on competitive programming and algorithms.
-          </p>
-          <div class="education-card-inline">
-            <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-            <div class="edu-details">
-              <h4>JECRC University, Jaipur</h4>
-              <p class="edu-meta">B.Tech in Computer Science | 2022 - 2026</p>
-              <p class="edu-coursework"><strong>Key Coursework:</strong> OOPs, Data Structures, Algorithms, Operating Systems, Software Engineering, DBMS, Computer Networks, System Design</p>
-            </div>
+    <!-- HERO SECTION: Asymmetric 12-Col Bento -->
+    <section id="hero" class="grid grid-cols-12 gap-gutter-xl items-stretch">
+      <!-- Left 7 Cols: Editorial Identity & CTAs -->
+      <div class="col-span-7 flex flex-col justify-between gap-gutter-lg bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-xl brutal-shadow">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md flex-wrap">
+            <!-- COMPONENT: chip-with-icon -->
+            <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs bg-dark-surface-variant text-dark-on-surface-variant border border-dark-outline rounded-full">
+              <span class="material-symbols-outlined text-label-sm text-dark-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">fiber_manual_record</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Open to Roles · B.Tech CSE 2026</span>
+            </span>
+
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">JAIPUR, IN · UTC+5:30</span>
           </div>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-dark-on-surface text-balance">
+            Avish Jhalani
+          </h1>
+
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-primary">&gt;_</span>
+            <span id="heroRoleText" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Full-Stack &amp; AI Systems Engineer</span>
+          </div>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+            Building high-throughput backend pipelines, real-time collaborative workspaces, and agentic AI developer tooling with Node.js, NestJS, FastAPI, and DuckDB.
+          </p>
         </div>
-        
-        <div class="about-stats-column">
-          <div class="stat-card glow-card">
-            <div class="stat-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
-            <div class="stat-info">
-              <span class="stat-num" data-target="500">0</span><span class="stat-plus">+</span>
-              <p class="stat-label">Coding Problems Solved</p>
-            </div>
-          </div>
-          
-          <div class="stat-card glow-card">
-            <div class="stat-icon"><i class="fa-solid fa-ranking-star"></i></div>
-            <div class="stat-info">
-              <span class="stat-text">Top 14%</span>
-              <p class="stat-label">LeetCode Contest Rating</p>
-            </div>
+
+        <div class="flex flex-col gap-gutter-lg pt-gutter-md border-t border-dark-outline-variant">
+          <div class="flex items-center gap-gutter-md flex-wrap">
+            <!-- COMPONENT: button-primary -->
+            <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md bg-dark-primary text-dark-on-primary border-2 border-dark-outline rounded brutal-interactive cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-on-surface">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Projects</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md bg-dark-surface-container text-dark-on-surface border-2 border-dark-outline rounded brutal-interactive cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Get in Touch</span>
+            </a>
           </div>
 
-          <div class="stat-card glow-card">
-            <div class="stat-icon"><i class="fa-brands fa-google"></i></div>
-            <div class="stat-info">
-              <span class="stat-text">Certified</span>
-              <p class="stat-label">Google Cloud Foundation</p>
-            </div>
-          </div>
-
-          <div class="stat-card glow-card">
-            <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-            <div class="stat-info">
-              <span class="stat-num" data-target="8">0</span><span class="stat-plus">.7</span>
-              <p class="stat-label">B.Tech CGPA</p>
-            </div>
+          <div class="flex items-center gap-gutter-md flex-wrap">
+            <a href="https://github.com/avishjhalani" target="_blank" rel="noopener noreferrer" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface hover:text-dark-primary underline underline-offset-4">GitHub</a>
+            <span class="text-dark-outline-variant">/</span>
+            <a href="https://linkedin.com/in/avishjhalani" target="_blank" rel="noopener noreferrer" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface hover:text-dark-primary underline underline-offset-4">LinkedIn</a>
+            <span class="text-dark-outline-variant">/</span>
+            <a href="https://leetcode.com/u/avishjhalani/" target="_blank" rel="noopener noreferrer" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface hover:text-dark-primary underline underline-offset-4">LeetCode</a>
+            <span class="text-dark-outline-variant">/</span>
+            <a href="https://codeforces.com/profile/avishjhalani" target="_blank" rel="noopener noreferrer" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface hover:text-dark-primary underline underline-offset-4">Codeforces</a>
           </div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Experience Section -->
-  <section class="experience-section" id="experience">
-    <div class="section-container">
-      <div class="section-header center">
-        <h2 class="section-title scramble-text" data-value="Work Experience">Work Experience</h2>
-        <div class="section-underline"></div>
+      <!-- Right 5 Cols: Interactive Terminal + Bento Metrics -->
+      <div class="col-span-5 flex flex-col gap-gutter-lg">
+        <!-- Interactive Terminal Card -->
+        <div class="bg-dark-surface-container-lowest text-dark-on-surface border-2 border-dark-outline rounded p-gutter-lg brutal-shadow flex flex-col gap-gutter-md flex-1">
+          <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-term-tab="spec" class="term-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-mono text-mono-sm cursor-pointer">
+                <span data-design-text-token="mono-sm">engineer.json</span>
+              </button>
+              <button type="button" data-term-tab="benchmarks" class="term-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface font-mono text-mono-sm cursor-pointer">
+                <span data-design-text-token="mono-sm">benchmarks.log</span>
+              </button>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">terminal</span>
+          </div>
+
+          <div id="termPanelSpec" class="font-mono text-mono-md flex flex-col gap-gutter-xs">
+            <p><span data-design-text-token="mono-md" class="text-dark-primary">const</span> avish = {</p>
+            <p class="pl-gutter-md"><span data-design-text-token="mono-md">university: &#34;JECRC &#39;26 (8.7 CGPA)&#34;,</span></p>
+            <p class="pl-gutter-md"><span data-design-text-token="mono-md">focus: [&#34;Backend&#34;, &#34;CRDTs&#34;, &#34;Agentic AI&#34;],</span></p>
+            <p class="pl-gutter-md"><span data-design-text-token="mono-md">stack: [&#34;TypeScript&#34;, &#34;Python&#34;, &#34;C++&#34;],</span></p>
+            <p class="pl-gutter-md"><span data-design-text-token="mono-md">cert: &#34;Google Cloud Foundation&#34;,</span></p>
+            <p class="pl-gutter-md"><span data-design-text-token="mono-md">status: &#34;Ready to ship&#34;</span></p>
+            <p>};</p>
+          </div>
+
+          <div id="termPanelBenchmarks" hidden class="font-mono text-mono-sm flex flex-col gap-gutter-sm">
+            <p><span data-design-text-token="mono-sm" class="text-dark-primary">[PowerPilot]</span> <span data-design-text-token="mono-sm">500k rows profiled in 8.6s (&lt;35MB RAM)</span></p>
+            <p><span data-design-text-token="mono-sm" class="text-dark-primary">[Collab-Docs]</span> <span data-design-text-token="mono-sm">~327ms cross-continent Yjs sync</span></p>
+            <p><span data-design-text-token="mono-sm" class="text-dark-primary">[Collab-Docs]</span> <span data-design-text-token="mono-sm">98% PostgreSQL write reduction</span></p>
+            <p><span data-design-text-token="mono-sm" class="text-dark-primary">[ResolveDesk]</span> <span data-design-text-token="mono-sm">LangGraph HITL + Gemini Vision + 10/10 pytest E2E</span></p>
+          </div>
+        </div>
+
+        <!-- 2x2 Bento Metric Tiles -->
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-md brutal-shadow flex flex-col justify-between gap-gutter-xs h-full">
+            <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-dark-primary tabular-nums">500+</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">DSA Problems Solved</span>
+          </article>
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-md brutal-shadow flex flex-col justify-between gap-gutter-xs h-full">
+            <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-dark-on-surface tabular-nums">Top 14%</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">LeetCode Contest Rank</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section id="projects" class="flex flex-col gap-gutter-xl">
+      <div class="flex items-end justify-between gap-gutter-lg flex-wrap border-b-2 border-dark-outline pb-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">01 / SELECTED WORK</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md text-dark-on-surface">Featured Engineering Systems</h2>
+        </div>
+
+        <!-- Filter Chips -->
+        <div class="flex items-center gap-gutter-sm flex-wrap" role="group" aria-label="Filter projects">
+          <button type="button" data-proj-filter="all" aria-pressed="true" class="proj-filter-btn px-gutter-md py-gutter-xs bg-dark-primary text-dark-on-primary border border-dark-outline rounded-full cursor-pointer">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">All Systems</span>
+          </button>
+          <button type="button" data-proj-filter="ai" aria-pressed="false" class="proj-filter-btn px-gutter-md py-gutter-xs bg-dark-surface-container-low text-dark-on-surface border border-dark-outline rounded-full cursor-pointer hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">AI &amp; Data</span>
+          </button>
+          <button type="button" data-proj-filter="realtime" aria-pressed="false" class="proj-filter-btn px-gutter-md py-gutter-xs bg-dark-surface-container-low text-dark-on-surface border border-dark-outline rounded-full cursor-pointer hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Real-Time &amp; Full-Stack</span>
+          </button>
+        </div>
       </div>
 
-      <div class="timeline-container">
-        <div class="timeline-line"></div>
-        
-        <!-- Experience Item -->
-        <div class="timeline-item reveal-on-scroll">
-          <div class="timeline-dot"></div>
-          <div class="timeline-date">Jan 2026 - June 2026</div>
-          <div class="timeline-card glow-card">
-            <div class="timeline-header">
-              <div class="company-brand">
-                <i class="fa-solid fa-brain company-logo-icon"></i>
-                <div>
-                  <h3 class="role-title">Software Engineering Intern</h3>
-                  <h4 class="company-name">Global AI Technologies</h4>
-                </div>
+      <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Project 1: PowerPilot AI -->
+        <article data-proj-cat="ai" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-lg brutal-interactive flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">AGENTIC BI PIPELINE</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">PowerPilot AI</h3>
               </div>
-              <span class="work-tag">Internship</span>
+              <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">psychology</span>
             </div>
-            
-            <p class="experience-desc">
-              Part of the engineering team focused on building analytic flows, data pipeline systems, and internal operational dashboards to scale performance metrics.
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Autonomous agentic pipeline that ingests raw CSV/Parquet, cleans, models, and compiles Power BI dashboards end-to-end.
             </p>
-            
-            <ul class="experience-points">
-              <li>
-                <i class="fa-solid fa-circle-chevron-right list-bullet"></i>
-                <span>Conducted end-to-end analysis of <strong>100,000+ row</strong> Q4 e-commerce transaction dataset using Python (Pandas, NumPy, Matplotlib) and MySQL, applying hypothesis testing (Chi-square tests for categorical association, correlation analysis) to identify root causes behind a return rate spike from 12% to 19%.</span>
-              </li>
-              <li>
-                <i class="fa-solid fa-circle-chevron-right list-bullet"></i>
-                <span>Utilized cohort and segment-wise statistical comparison to isolate the two highest-risk drivers: COD orders (<strong>84.4% return rate</strong> vs. prepaid orders, validated via Chi-square test of independence) and size-mismatch returns (37% of total, confirmed as significant contributor via proportion z-test).</span>
-              </li>
-              <li>
-                <i class="fa-solid fa-circle-chevron-right list-bullet"></i>
-                <span>Designed and built an interactive <strong>Power BI dashboard</strong> from raw CSV data — cleaning, modelling relationships, and visualizing key return trends translating insights into operational recommendations.</span>
-              </li>
+
+            <!-- Interactive Card View Tabs -->
+            <div class="flex items-center gap-gutter-xs border-b border-dark-outline-variant pb-gutter-xs">
+              <button type="button" data-card-tab="impact" class="card-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-label text-label-sm cursor-pointer">Impact</button>
+              <button type="button" data-card-tab="stack" class="card-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface font-label text-label-sm cursor-pointer">Stack</button>
+            </div>
+
+            <ul class="tab-panel-impact flex flex-col gap-gutter-sm font-body text-body-md text-dark-on-surface">
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">bolt</span><span data-design-text-token="body-md" class="tabular-nums"><strong>500,000+ rows</strong> in 8.6s at &lt;35MB RAM via DuckDB &amp; Polars.</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">memory</span><span data-design-text-token="body-md">Groq gpt-oss-120b synthesizes 6–8 DAX measures in 4k context.</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">shield</span><span data-design-text-token="body-md">Sandboxed AST layer with 3-attempt recovery &amp; zero unsafe runs.</span></li>
             </ul>
 
-            <div class="tech-stack-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Pandas</span>
-              <span class="tag">NumPy</span>
-              <span class="tag">Matplotlib</span>
-              <span class="tag">MySQL</span>
-              <span class="tag">Power BI</span>
-              <span class="tag">Excel</span>
+            <div hidden class="tab-panel-stack flex flex-wrap gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Python</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">FastAPI</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">DuckDB</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Polars</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Groq LLM</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Docker</span>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Projects Section -->
-  <section class="projects-section" id="projects">
-    <div class="section-container">
-      <div class="section-header center">
-        <h2 class="section-title scramble-text" data-value="Featured Projects">Featured Projects</h2>
-        <div class="section-underline"></div>
-      </div>
-
-      <div class="projects-grid">
-        
-        <!-- Project 1: PowerPilot AI -->
-        <article class="project-card glow-card reveal-on-scroll stagger-1">
-          <div class="project-top">
-            <div class="project-icon-box">
-              <i class="fa-solid fa-brain"></i>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/avishjhalani/PowerPilot-AI" target="_blank" class="project-link magnetic" title="View Repository"><i class="fa-brands fa-github"></i></a>
-              <a href="https://powerpilot-ai-y758.onrender.com/" target="_blank" class="project-link magnetic" title="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-            </div>
-          </div>
-          <h3 class="project-title">PowerPilot AI</h3>
-          <p class="project-description">
-            Autonomous agentic pipeline that ingests raw CSV/Parquet, cleans, models, and compiles Power BI dashboards end-to-end.
-          </p>
-          <ul class="project-details-list">
-            <li><i class="fa-solid opacity-icon fa-bolt"></i> <span>Ingests <strong>500,000+ records in 8.6s</strong> at <strong>&lt;35MB peak RAM</strong> via zero-copy DuckDB profiling and Polars streaming.</span></li>
-            <li><i class="fa-solid opacity-icon fa-microchip"></i> <span>Semantic agent (<strong>Groq gpt-oss-120b</strong>) synthesizes 6–8 production-grade DAX measures within a 4,000-char context budget.</span></li>
-            <li><i class="fa-solid opacity-icon fa-shield-halved"></i> <span>Sandboxed AST-based execution layer with 3-attempt autonomous error recovery and <strong>zero unsafe executions</strong>.</span></li>
-          </ul>
-          <div class="project-tags">
-            <span>Python</span>
-            <span>FastAPI</span>
-            <span>DuckDB</span>
-            <span>Polars</span>
-            <span>Groq LLM</span>
-            <span>Docker</span>
-          </div>
+          <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant">
+            <a href="https://powerpilot-ai-y758.onrender.com/" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary hover:underline underline-offset-4 inline-flex items-center gap-gutter-xs">
+              <span>Launch Live App</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="https://github.com/avishjhalani/PowerPilot-AI" target="_blank" rel="noopener noreferrer" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface hover:text-dark-primary underline underline-offset-4">GitHub</a>
+          </footer>
         </article>
 
         <!-- Project 2: Collab-Docs -->
-        <article class="project-card glow-card reveal-on-scroll stagger-2">
-          <div class="project-top">
-            <div class="project-icon-box">
-              <i class="fa-solid fa-file-signature"></i>
+        <article data-proj-cat="realtime" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-lg brutal-interactive flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-tertiary">CRDT WORKSPACE</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Collab-Docs</h3>
+              </div>
+              <span class="material-symbols-outlined text-headline-md text-dark-tertiary" aria-hidden="true">description</span>
             </div>
-            <div class="project-links">
-              <a href="https://github.com/avishjhalani/Collab-Docs" target="_blank" class="project-link magnetic" title="View Repository"><i class="fa-brands fa-github"></i></a>
-              <a href="https://collabdocs-ten.vercel.app/" target="_blank" class="project-link magnetic" title="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Real-time collaborative document workspace powered by Yjs CRDTs and WebSockets for cross-continent document syncing.
+            </p>
+
+            <div class="flex items-center gap-gutter-xs border-b border-dark-outline-variant pb-gutter-xs">
+              <button type="button" data-card-tab="impact" class="card-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-label text-label-sm cursor-pointer">Impact</button>
+              <button type="button" data-card-tab="stack" class="card-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface font-label text-label-sm cursor-pointer">Stack</button>
+            </div>
+
+            <ul class="tab-panel-impact flex flex-col gap-gutter-sm font-body text-body-md text-dark-on-surface">
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-dark-tertiary" aria-hidden="true">sync</span><span data-design-text-token="body-md" class="tabular-nums"><strong>~327ms</strong> average cross-continent sync across load-balanced nodes.</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-dark-tertiary" aria-hidden="true">speed</span><span data-design-text-token="body-md" class="tabular-nums"><strong>98%</strong> PostgreSQL write reduction via 5s debounced state-save.</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-dark-tertiary" aria-hidden="true">compress</span><span data-design-text-token="body-md" class="tabular-nums">30–60 byte binary Yjs delta frames broadcast over Redis Pub/Sub.</span></li>
+            </ul>
+
+            <div hidden class="tab-panel-stack flex flex-wrap gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">React</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">NestJS</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Yjs</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Socket.io</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">PostgreSQL</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Redis</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Prisma</span>
             </div>
           </div>
-          <h3 class="project-title">Collab-Docs</h3>
-          <p class="project-description">
-            Real-time collaborative document workspace using Yjs CRDTs and WebSockets for cross-continent document syncing.
-          </p>
-          <ul class="project-details-list">
-            <li><i class="fa-solid opacity-icon fa-arrows-spin"></i> <span>Syncs edits across load-balanced instances in <strong>~327ms</strong> average latency on cross-continent connections.</span></li>
-            <li><i class="fa-solid opacity-icon fa-bolt"></i> <span>Reduced PostgreSQL overhead by <strong>98%</strong> by replacing per-keystroke writes with a 5s debounced state-save.</span></li>
-            <li><i class="fa-solid opacity-icon fa-compress"></i> <span>Transmits small compressed binary Yjs deltas (30–60 bytes/frame) instead of full document state via Redis Pub/Sub.</span></li>
-          </ul>
-          <div class="project-tags">
-            <span>React</span>
-            <span>NestJS</span>
-            <span>Yjs</span>
-            <span>Socket.io</span>
-            <span>PostgreSQL</span>
-            <span>Redis</span>
-            <span>Prisma</span>
-            <span>Docker</span>
-          </div>
+
+          <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant">
+            <a href="https://collabdocs-ten.vercel.app/" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary hover:underline underline-offset-4 inline-flex items-center gap-gutter-xs">
+              <span>Launch Live App</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="https://github.com/avishjhalani/Collab-Docs" target="_blank" rel="noopener noreferrer" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface hover:text-dark-primary underline underline-offset-4">GitHub</a>
+          </footer>
         </article>
 
-        <!-- Project 3: BloodLink -->
-        <article class="project-card glow-card reveal-on-scroll stagger-3">
-          <div class="project-top">
-            <div class="project-icon-box">
-              <i class="fa-solid fa-droplet"></i>
+        <!-- Project 3: ResolveDesk -->
+        <article data-proj-cat="ai" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-lg brutal-interactive flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">MULTI-AGENT AI SUPPORT</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">ResolveDesk</h3>
+              </div>
+              <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">support_agent</span>
             </div>
-            <div class="project-links">
-              <a href="https://github.com/avishjhalani/BloodLink" target="_blank" class="project-link magnetic" title="View Repository"><i class="fa-brands fa-github"></i></a>
-              <a href="https://bloodlink1.vercel.app/" target="_blank" class="project-link magnetic" title="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Stateful multi-agent AI support workflow with LangGraph, multimodal defect verification, policy RAG, and Human-in-the-Loop supervisor review.
+            </p>
+
+            <div class="flex items-center gap-gutter-xs border-b border-dark-outline-variant pb-gutter-xs">
+              <button type="button" data-card-tab="impact" class="card-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-label text-label-sm cursor-pointer">Impact</button>
+              <button type="button" data-card-tab="stack" class="card-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface font-label text-label-sm cursor-pointer">Stack</button>
+            </div>
+
+            <ul class="tab-panel-impact flex flex-col gap-gutter-sm font-body text-body-md text-dark-on-surface">
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">alt_route</span><span data-design-text-token="body-md" class="tabular-nums">Automates fast-track refunds <strong>under $50</strong>; pauses high-risk claims for HITL review.</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">image_search</span><span data-design-text-token="body-md">Multimodal defect checks &amp; policy RAG via <strong>Gemini Vision</strong>, <strong>AWS S3</strong> &amp; <strong>ChromaDB</strong>.</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">verified</span><span data-design-text-token="body-md" class="tabular-nums">Verified via a <strong>10-case pytest E2E suite (10/10 passing)</strong> covering guardrails &amp; HITL.</span></li>
+            </ul>
+
+            <div hidden class="tab-panel-stack flex flex-wrap gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Python</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">LangGraph</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">FastAPI</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Groq</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Gemini Vision</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">ChromaDB</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">AWS S3</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">React</span>
             </div>
           </div>
-          <h3 class="project-title">BloodLink</h3>
-          <p class="project-description">
-            Full-stack donor-matching platform that geolocates and matches blood requests to eligible donors in a 10km radius.
-          </p>
-          <ul class="project-details-list">
-            <li><i class="fa-solid opacity-icon fa-location-crosshairs"></i> <span>Matches donors within 10km using <strong>PostGIS spatial queries</strong> (ST_DWithin, ST_Distance).</span></li>
-            <li><i class="fa-solid opacity-icon fa-clipboard-check"></i> <span>Core donor flow verified with an <strong>11-case E2E test suite</strong> passing on seeded PostgreSQL (Jest/Supertest).</span></li>
-            <li><i class="fa-solid opacity-icon fa-shield-halved"></i> <span>Secured sessions using <strong>JWT stored in httpOnly, sameSite cookies</strong>, protecting against XSS theft.</span></li>
-          </ul>
-          <div class="project-tags">
-            <span>Next.js</span>
-            <span>NestJS</span>
-            <span>PostgreSQL</span>
-            <span>Redis</span>
-            <span>Prisma</span>
-            <span>JWT</span>
-            <span>Nodemailer</span>
-          </div>
+
+          <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant">
+            <a href="https://github.com/avishjhalani" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary hover:underline underline-offset-4 inline-flex items-center gap-gutter-xs">
+              <span>View Project</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <a href="https://github.com/avishjhalani" target="_blank" rel="noopener noreferrer" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface hover:text-dark-primary underline underline-offset-4">GitHub</a>
+          </footer>
         </article>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Skills Section -->
-  <section class="skills-section" id="skills">
-    <div class="section-container">
-      <div class="section-header center">
-        <h2 class="section-title scramble-text" data-value="Technical Arsenal">Technical Arsenal</h2>
-        <div class="section-underline"></div>
+    <!-- EXPERIENCE & EDUCATION SECTION -->
+    <section id="experience" class="flex flex-col gap-gutter-xl">
+      <div class="flex items-end justify-between gap-gutter-lg flex-wrap border-b-2 border-dark-outline pb-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">02 / TRACK RECORD</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md text-dark-on-surface">Experience &amp; Education</h2>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm" role="tablist" aria-label="Experience and Education">
+          <button type="button" data-exp-tab="work" aria-selected="true" class="exp-tab-btn px-gutter-md py-gutter-xs bg-dark-primary text-dark-on-primary border border-dark-outline rounded-full cursor-pointer">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Work Experience</span>
+          </button>
+          <button type="button" data-exp-tab="edu" aria-selected="false" class="exp-tab-btn px-gutter-md py-gutter-xs bg-dark-surface-container-low text-dark-on-surface border border-dark-outline rounded-full cursor-pointer">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Education &amp; Certs</span>
+          </button>
+        </div>
       </div>
 
-      <div class="skills-grid">
-        
-        <!-- Category 1: Languages -->
-        <div class="skill-category-card glow-card reveal-on-scroll stagger-1">
-          <div class="category-header">
-            <i class="fa-solid fa-code category-icon"></i>
-            <h3>Languages</h3>
-          </div>
-          <div class="skills-list">
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>JavaScript / TypeScript</span>
-                <span>90%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 90%;"></div></div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>C / C++</span>
-                <span>85%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 85%;"></div></div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>Python</span>
-                <span>85%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 85%;"></div></div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>SQL</span>
-                <span>80%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 80%;"></div></div>
-            </div>
+      <!-- Work Experience Panel -->
+      <div id="expPanelWork" class="bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-xl brutal-shadow grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-4 flex flex-col gap-gutter-sm border-r border-dark-outline-variant pr-gutter-lg">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">JAN 2026 — JUNE 2026</span>
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Software Engineering Intern</h3>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface-variant">Global AI Technologies</p>
+          <div class="flex flex-wrap gap-gutter-xs pt-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Python</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Pandas</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">MySQL</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline rounded">Power BI</span>
           </div>
         </div>
 
-        <!-- Category 2: Web & Cloud -->
-        <div class="skill-category-card glow-card reveal-on-scroll stagger-2">
-          <div class="category-header">
-            <i class="fa-solid fa-cloud-sun category-icon"></i>
-            <h3>Web & Cloud</h3>
-          </div>
-          <div class="skills-list">
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>Node.js / Express.js</span>
-                <span>90%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 90%;"></div></div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>Next.js / React</span>
-                <span>85%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 85%;"></div></div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>FastAPI / Python APIs</span>
-                <span>85%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 85%;"></div></div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>RESTful APIs & Socket.io</span>
-                <span>90%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 90%;"></div></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Category 3: Databases & Tools -->
-        <div class="skill-category-card glow-card reveal-on-scroll stagger-3">
-          <div class="category-header">
-            <i class="fa-solid fa-screwdriver-wrench category-icon"></i>
-            <h3>Tools & Databases</h3>
-          </div>
-          <div class="skills-list">
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>PostgreSQL / Redis</span>
-                <span>85%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 85%;"></div></div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>Prisma ORM</span>
-                <span>85%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 85%;"></div></div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>Docker & Containers</span>
-                <span>80%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 80%;"></div></div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-info">
-                <span>DuckDB, Polars & Git</span>
-                <span>85%</span>
-              </div>
-              <div class="skill-bar-bg"><div class="skill-bar-fill" style="--percent: 85%;"></div></div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section class="contact-section" id="contact">
-    <div class="section-container">
-      <div class="section-header center">
-        <h2 class="section-title scramble-text" data-value="Get In Touch">Get In Touch</h2>
-        <div class="section-underline"></div>
-      </div>
-
-      <div class="contact-grid">
-        <div class="contact-info-column reveal-on-scroll">
-          <h3>Let's build something epic!</h3>
-          <p>
-            Whether you want to discuss a software engineering role, a development project, or just chat about algorithms and technology, feel free to drop a message. I am actively looking for opportunities!
+        <div class="col-span-8 flex flex-col gap-gutter-md">
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">
+            Engineered analytics pipelines and operational dashboards to isolate root causes of e-commerce return spikes.
           </p>
-          
-          <div class="contact-details-list">
-            <div class="contact-detail-item">
-              <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
-              <div class="detail-info">
-                <span>Email Me</span>
-                <a href="mailto:avishjhalani20@gmail.com">avishjhalani20@gmail.com</a>
-              </div>
-            </div>
-            
-            <div class="contact-detail-item">
-              <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
-              <div class="detail-info">
-                <span>Call Me</span>
-                <a href="tel:+919351018609">+91 9351018609</a>
-              </div>
-            </div>
-
-            <div class="contact-detail-item">
-              <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
-              <div class="detail-info">
-                <span>Location</span>
-                <p>Jaipur, Rajasthan, India</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="contact-form-column reveal-on-scroll">
-          <form class="contact-form glow-card" id="contactForm">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name">Your Name</label>
-                <input type="text" id="name" name="name" required placeholder="John Doe">
-              </div>
-              <div class="form-group">
-                <label for="email">Your Email</label>
-                <input type="email" id="email" name="email" required placeholder="john@example.com">
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" required placeholder="Job Opportunity / Collab">
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" required placeholder="Let's build something cool..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary form-submit magnetic">
-              <span>Send Message</span>
-              <i class="fa-solid fa-paper-plane"></i>
-            </button>
-          </form>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">arrow_right</span>
+              <span data-design-text-token="body-md" class="tabular-nums">Analyzed <strong>100,000+ Q4 e-commerce transactions</strong> using Python (Pandas, NumPy, Matplotlib) and MySQL, applying Chi-square and correlation tests to diagnose a return spike from 12% to 19%.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">arrow_right</span>
+              <span data-design-text-token="body-md" class="tabular-nums">Isolated highest-risk drivers via cohort analysis: COD orders (<strong>84.4% return rate</strong>) and size-mismatch returns (37% of total, validated via proportion z-test).</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">arrow_right</span>
+              <span data-design-text-token="body-md">Built an interactive <strong>Power BI dashboard</strong> from raw CSVs, translating statistical findings into operational recommendations projecting a 7–11% return reduction.</span>
+            </li>
+          </ul>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-logo">AJ<span>.</span></div>
-      <p class="footer-copyright">&copy; 2026 Avish Jhalani. Handcrafted with passion.</p>
-      <div class="footer-socials">
-        <a href="https://github.com/avishjhalani" target="_blank" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="https://linkedin.com/in/avishjhalani" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="mailto:avishjhalani20@gmail.com" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      <!-- Education Panel -->
+      <div id="expPanelEdu" hidden class="bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-xl brutal-shadow grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-5 flex flex-col gap-gutter-sm border-r border-dark-outline-variant pr-gutter-lg">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">2022 — 2026</span>
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">JECRC University, Jaipur</h3>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface-variant">B.Tech in Computer Science · CGPA 8.7</p>
+        </div>
+        <div class="col-span-7 flex flex-col gap-gutter-md">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">
+            <strong>Core Coursework:</strong> Data Structures &amp; Algorithms, Object-Oriented Programming, Operating Systems, DBMS, Computer Networks, System Design, Software Engineering.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+            <strong>Certifications &amp; Competitive Programming:</strong> Google Cloud Foundation Certified, 500+ algorithmic problems solved, Top 14% LeetCode Contest Rating.
+          </p>
+        </div>
       </div>
-    </div>
-  </footer>
+    </section>
 
-  <!-- Resume AI Chatbot Widget -->
-  <div class="chatbot-container" id="chatbotContainer">
-    <!-- Chat Button Launcher -->
-    <button class="chatbot-launcher magnetic" id="chatbotLauncher" aria-label="Open Chat Assistant">
-      <i class="fa-solid fa-robot chat-open-icon"></i>
-      <i class="fa-solid fa-xmark chat-close-icon" style="display: none;"></i>
-      <span class="launcher-pulse"></span>
-    </button>
-
-    <!-- Chat Window -->
-    <div class="chatbot-window" id="chatbotWindow">
-      <!-- Chat Window Header -->
-      <div class="chatbot-header">
-        <div class="chatbot-header-info">
-          <div class="chatbot-avatar-container">
-            <i class="fa-solid fa-robot chatbot-avatar-icon"></i>
-            <span class="chatbot-online-indicator"></span>
-          </div>
+    <!-- TECHNICAL ARSENAL & AI RESUME ASSISTANT (Split 12-Col Bento) -->
+    <section id="skills" class="grid grid-cols-12 gap-gutter-xl items-stretch">
+      <!-- Left 6 Cols: Interactive Skill Matrix -->
+      <div class="col-span-6 bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-xl brutal-shadow flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-md flex-wrap">
           <div>
-            <h4 class="chatbot-title">AJ Resume Bot</h4>
-            <span class="chatbot-subtitle">AI Assistant</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">03 / ARSENAL</span>
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg text-dark-on-surface">Technical Stack</h2>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" data-skill-cat="lang" class="skill-tab-btn px-gutter-sm py-gutter-xs bg-dark-primary text-dark-on-primary border border-dark-outline rounded font-label text-label-sm cursor-pointer">Languages</button>
+            <button type="button" data-skill-cat="web" class="skill-tab-btn px-gutter-sm py-gutter-xs bg-dark-surface-container text-dark-on-surface border border-dark-outline rounded font-label text-label-sm cursor-pointer">Web &amp; AI</button>
+            <button type="button" data-skill-cat="data" class="skill-tab-btn px-gutter-sm py-gutter-xs bg-dark-surface-container text-dark-on-surface border border-dark-outline rounded font-label text-label-sm cursor-pointer">Data &amp; Infra</button>
           </div>
         </div>
-        <div class="chatbot-header-actions">
-          <button class="chatbot-action-btn" id="chatbotClearHistory" title="Clear Chat History">
-            <i class="fa-solid fa-trash-can"></i>
-          </button>
-          <button class="chatbot-action-btn" id="chatbotMaximize" title="Maximize Window">
-            <i class="fa-solid fa-expand"></i>
-          </button>
-          <button class="chatbot-action-btn" id="chatbotClose" title="Minimize Chat">
-            <i class="fa-solid fa-minus"></i>
-          </button>
+
+        <div id="skillListLang" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">JavaScript / TypeScript</span><span data-design-text-token="mono-sm" class="tabular-nums">90%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-primary" style="width: 90%"></div></div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">C / C++</span><span data-design-text-token="mono-sm" class="tabular-nums">85%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-primary" style="width: 85%"></div></div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">Python</span><span data-design-text-token="mono-sm" class="tabular-nums">85%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-primary" style="width: 85%"></div></div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">SQL (PostgreSQL / MySQL)</span><span data-design-text-token="mono-sm" class="tabular-nums">80%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-primary" style="width: 80%"></div></div>
+          </div>
+        </div>
+
+        <div id="skillListWeb" hidden class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">Node.js / NestJS / Express</span><span data-design-text-token="mono-sm" class="tabular-nums">90%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-tertiary" style="width: 90%"></div></div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">Next.js / React</span><span data-design-text-token="mono-sm" class="tabular-nums">85%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-tertiary" style="width: 85%"></div></div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">FastAPI / Agentic LLM Pipelines</span><span data-design-text-token="mono-sm" class="tabular-nums">85%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-tertiary" style="width: 85%"></div></div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">Socket.io / Yjs CRDTs</span><span data-design-text-token="mono-sm" class="tabular-nums">90%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-tertiary" style="width: 90%"></div></div>
+          </div>
+        </div>
+
+        <div id="skillListData" hidden class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">PostgreSQL / PostGIS / Redis</span><span data-design-text-token="mono-sm" class="tabular-nums">85%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-secondary" style="width: 85%"></div></div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">DuckDB / Polars / Pandas</span><span data-design-text-token="mono-sm" class="tabular-nums">85%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-secondary" style="width: 85%"></div></div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">Prisma ORM</span><span data-design-text-token="mono-sm" class="tabular-nums">85%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-secondary" style="width: 85%"></div></div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-mono text-mono-sm"><span data-design-text-token="mono-sm">Docker &amp; Git</span><span data-design-text-token="mono-sm" class="tabular-nums">80%</span></div>
+            <div class="h-3 bg-dark-surface-container border border-dark-outline rounded-sm overflow-hidden"><div class="h-full bg-dark-secondary" style="width: 80%"></div></div>
+          </div>
         </div>
       </div>
 
-      <!-- Chat Messages Body -->
-      <div class="chatbot-messages" id="chatbotMessages">
-        <div class="chat-message bot">
-          <p>Hi! I'm Avish's AI assistant. Ask me anything about his projects, skills, education, or work history!</p>
+      <!-- Right 6 Cols: Interactive AJ Resume AI Assistant -->
+      <div id="assistant" class="col-span-6 bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-xl brutal-shadow flex flex-col justify-between gap-gutter-md">
+        <div class="flex items-center justify-between border-b-2 border-dark-outline pb-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">smart_toy</span>
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">AJ Resume Assistant</h2>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-tertiary">ONLINE · INTERACTIVE MODE</span>
+            </div>
+          </div>
+          <button id="clearChatBtn" type="button" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant hover:text-dark-primary cursor-pointer">Reset</button>
         </div>
-      </div>
 
-      <!-- Chat Quick Suggestion Chips -->
-      <div class="chatbot-suggestions" id="chatbotSuggestions">
-        <button class="suggestion-chip" type="button">Tell me about PowerPilot AI</button>
-        <button class="suggestion-chip" type="button">What projects has Avish built?</button>
-        <button class="suggestion-chip" type="button">What are his technical skills?</button>
-        <button class="suggestion-chip" type="button">Tell me about his work experience.</button>
-      </div>
+        <div id="chatMessages" class="flex flex-col gap-gutter-sm overflow-y-auto max-h-56 pr-gutter-xs">
+          <div class="bg-dark-surface-container-lowest border border-dark-outline rounded p-gutter-md">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">
+              Hi! I&#39;m Avish&#39;s interactive resume assistant. Click a prompt below or ask about PowerPilot AI, Collab-Docs, his internship, or his tech stack.
+            </p>
+          </div>
+        </div>
 
-      <!-- Chat Input Footer -->
-      <div class="chatbot-footer">
-        <form class="chatbot-input-form" id="chatbotInputForm">
-          <input type="text" id="chatbotInput" placeholder="Ask about Avish..." required autocomplete="off">
-          <button type="submit" id="chatbotSendBtn" aria-label="Send Message">
-            <i class="fa-solid fa-paper-plane"></i>
+        <!-- Quick Suggestion Chips -->
+        <div class="flex flex-wrap gap-gutter-xs">
+          <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="chat-chip px-gutter-sm py-gutter-xs bg-dark-surface-container text-dark-on-surface border border-dark-outline rounded-full hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Tell me about PowerPilot AI</span>
+          </button>
+          <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="chat-chip px-gutter-sm py-gutter-xs bg-dark-surface-container text-dark-on-surface border border-dark-outline rounded-full hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Work experience impact?</span>
+          </button>
+          <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="chat-chip px-gutter-sm py-gutter-xs bg-dark-surface-container text-dark-on-surface border border-dark-outline rounded-full hover:bg-dark-primary hover:text-dark-on-primary transition-colors duration-state-change cursor-pointer">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Core tech stack?</span>
+          </button>
+        </div>
+
+        <!-- Chat Input -->
+        <form id="chatForm" class="flex items-center gap-gutter-sm">
+          <label class="flex-1 flex items-center gap-gutter-sm px-gutter-md py-gutter-sm bg-dark-surface-container-lowest border-2 border-dark-outline rounded focus-within:border-dark-primary">
+            <span aria-hidden="true" class="material-symbols-outlined text-title-md text-dark-primary">terminal</span>
+            <input id="chatInput" type="text" placeholder="Ask about Avish&#39;s projects or skills..." class="w-full bg-transparent border-0 p-0 font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:ring-0">
+          </label>
+          <button type="submit" aria-label="Send question" class="px-gutter-md py-gutter-sm bg-dark-primary text-dark-on-primary border-2 border-dark-outline rounded brutal-shadow-sm cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
           </button>
         </form>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <!-- Scripts -->
-  <!-- GSAP Core -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <!-- GSAP ScrollTrigger -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-  <!-- Custom JS -->
-  <script src="script.js"></script>
-</body>
-</html>
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="bg-dark-surface-container-low border-2 border-dark-outline rounded p-gutter-xl brutal-shadow grid grid-cols-12 gap-gutter-xl">
+      <div class="col-span-5 flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary">04 / CONNECT</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md text-dark-on-surface">Let&#39;s Build Something Epic</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+            Actively looking for Software Engineering roles and high-impact collaborations. Reach out directly or drop a message.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md font-mono text-mono-md">
+          <a href="mailto:avishjhalani20@gmail.com" data-design-text-token="mono-md" class="text-dark-on-surface hover:text-dark-primary underline underline-offset-4">avishjhalani20@gmail.com</a>
+          <a href="tel:+919351018609" data-design-text-token="mono-md" class="text-dark-on-surface hover:text-dark-primary tabular-nums">+91 9351018609</a>
+          <span data-design-text-token="mono-md" class="text-dark-on-surface-variant">Jaipur, Rajasthan, India</span>
+        </div>
+      </div>
+
+      <form id="contactForm" class="col-span-7 grid grid-cols-2 gap-gutter-md">
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">Your Name</span>
+          <input type="text" required placeholder="Rohan Sharma" class="px-gutter-md py-gutter-sm bg-dark-surface-container-lowest border-2 border-dark-outline rounded font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-0">
+        </label>
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">Your Email</span>
+          <input type="email" required placeholder="rohan@company.com" class="px-gutter-md py-gutter-sm bg-dark-surface-container-lowest border-2 border-dark-outline rounded font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-0">
+        </label>
+        <label class="col-span-2 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">Message</span>
+          <textarea rows="3" required placeholder="Let&#39;s discuss a role or engineering project..." class="px-gutter-md py-gutter-sm bg-dark-surface-container-lowest border-2 border-dark-outline rounded font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-0"></textarea>
+        </label>
+        <div class="col-span-2 flex items-center justify-between gap-gutter-md">
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md bg-dark-primary text-dark-on-primary border-2 border-dark-outline rounded brutal-interactive cursor-pointer">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Send Message</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          </button>
+          <span id="contactToast" hidden data-design-text-token="label-sm" class="font-label text-label-sm text-dark-tertiary">Message queued for Avish!</span>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="border-t-2 border-dark-outline bg-dark-surface-container-low py-gutter-lg mt-gutter-xl">
+    <div class="max-w-7xl mx-auto px-gutter-lg flex items-center justify-between gap-gutter-md">
+      <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">AJ<span class="text-dark-primary">.</span></span>
+      <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">© 2026 Avish Jhalani · Engineered with Editorial Signal</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Hero role cycling
+      var roles = ["Full-Stack & AI Systems Engineer", "Backend & Distributed Systems", "Competitive Programmer"];
+      var roleIdx = 0;
+      var roleEl = document.getElementById("heroRoleText");
+      if (roleEl) {
+        setInterval(function () {
+          roleIdx = (roleIdx + 1) % roles.length;
+          roleEl.textContent = roles[roleIdx];
+        }, 3000);
+      }
+
+      // Nav Ask AI smooth scroll + focus
+      var navAiBtn = document.getElementById("navAskAiBtn");
+      if (navAiBtn) {
+        navAiBtn.addEventListener("click", function () {
+          var el = document.getElementById("assistant");
+          if (el) el.scrollIntoView({ behavior: "smooth" });
+          var inp = document.getElementById("chatInput");
+          if (inp) setTimeout(function () { inp.focus(); }, 300);
+        });
+      }
+
+      // Terminal tabs
+      var termBtns = document.querySelectorAll("[data-term-tab]");
+      var pSpec = document.getElementById("termPanelSpec");
+      var pBench = document.getElementById("termPanelBenchmarks");
+      termBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var tab = btn.getAttribute("data-term-tab");
+          termBtns.forEach(function (b) {
+            b.className = "term-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface font-mono text-mono-sm cursor-pointer";
+          });
+          btn.className = "term-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-mono text-mono-sm cursor-pointer";
+          if (tab === "spec") { pSpec.hidden = false; pBench.hidden = true; }
+          else { pSpec.hidden = true; pBench.hidden = false; }
+        });
+      });
+
+      // Project category filter
+      var filterBtns = document.querySelectorAll("[data-proj-filter]");
+      var projCards = document.querySelectorAll(".project-card");
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var cat = btn.getAttribute("data-proj-filter");
+          filterBtns.forEach(function (b) {
+            b.setAttribute("aria-pressed", "false");
+            b.className = "proj-filter-btn px-gutter-md py-gutter-xs bg-dark-surface-container-low text-dark-on-surface border border-dark-outline rounded-full cursor-pointer hover:bg-dark-surface-container-high";
+          });
+          btn.setAttribute("aria-pressed", "true");
+          btn.className = "proj-filter-btn px-gutter-md py-gutter-xs bg-dark-primary text-dark-on-primary border border-dark-outline rounded-full cursor-pointer";
+          projCards.forEach(function (card) {
+            card.hidden = !(cat === "all" || card.getAttribute("data-proj-cat") === cat);
+          });
+        });
+      });
+
+      // Per-project Impact / Stack tabs
+      projCards.forEach(function (card) {
+        var btns = card.querySelectorAll("[data-card-tab]");
+        var impact = card.querySelector(".tab-panel-impact");
+        var stack = card.querySelector(".tab-panel-stack");
+        btns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var target = btn.getAttribute("data-card-tab");
+            btns.forEach(function (b) {
+              b.className = "card-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface font-label text-label-sm cursor-pointer";
+            });
+            btn.className = "card-tab-btn px-gutter-sm py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-label text-label-sm cursor-pointer";
+            if (target === "impact") { impact.hidden = false; stack.hidden = true; }
+            else { impact.hidden = true; stack.hidden = false; }
+          });
+        });
+      });
+
+      // Experience / Education tabs
+      var expBtns = document.querySelectorAll("[data-exp-tab]");
+      var expWork = document.getElementById("expPanelWork");
+      var expEdu = document.getElementById("expPanelEdu");
+      expBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var t = btn.getAttribute("data-exp-tab");
+          expBtns.forEach(function (b) {
+            b.setAttribute("aria-selected", "false");
+            b.className = "exp-tab-btn px-gutter-md py-gutter-xs bg-dark-surface-container-low text-dark-on-surface border border-dark-outline rounded-full cursor-pointer";
+          });
+          btn.setAttribute("aria-selected", "true");
+          btn.className = "exp-tab-btn px-gutter-md py-gutter-xs bg-dark-primary text-dark-on-primary border border-dark-outline rounded-full cursor-pointer";
+          if (t === "work") { expWork.hidden = false; expEdu.hidden = true; }
+          else { expWork.hidden = true; expEdu.hidden = false; }
+        });
+      });
+
+      // Skill category tabs
+      var skillBtns = document.querySelectorAll("[data-skill-cat]");
+      var skillPanels = {
+        lang: document.getElementById("skillListLang"),
+        web: document.getElementById("skillListWeb"),
+        data: document.getElementById("skillListData")
+      };
+      skillBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var c = btn.getAttribute("data-skill-cat");
+          skillBtns.forEach(function (b) {
+            b.className = "skill-tab-btn px-gutter-sm py-gutter-xs bg-dark-surface-container text-dark-on-surface border border-dark-outline rounded font-label text-label-sm cursor-pointer";
+          });
+          btn.className = "skill-tab-btn px-gutter-sm py-gutter-xs bg-dark-primary text-dark-on-primary border border-dark-outline rounded font-label text-label-sm cursor-pointer";
+          Object.keys(skillPanels).forEach(function (k) {
+            if (skillPanels[k]) skillPanels[k].hidden = (k !== c);
+          });
+        });
+      });
+
+      // Interactive AJ Resume Assistant (Live Backend + Fallback)
+      var chatMessages = document.getElementById("chatMessages");
+      var chatForm = document.getElementById("chatForm");
+      var chatInput = document.getElementById("chatInput");
+      var clearBtn = document.getElementById("clearChatBtn");
+      var API_CHAT_URL = (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")
+        ? "/chat"
+        : "https://portfolio-h1vj.onrender.com/chat";
+
+      function getFallbackAnswer(q) {
+        var s = q.toLowerCase();
+        if (s.includes("resolvedesk") || s.includes("langgraph") || s.includes("rag")) return "ResolveDesk is a stateful multi-agent AI support workflow using LangGraph & Groq (fast-tracking refunds <$50, pausing high-risk claims for HITL review), with multimodal defect checks (Gemini Vision, AWS S3, ChromaDB RAG) and a 10/10 passing pytest E2E suite.";
+        if (s.includes("powerpilot")) return "PowerPilot AI ingests 500,000+ rows in 8.6s at <35MB RAM via DuckDB & Polars, synthesizing 6–8 DAX measures with Groq LLM and sandboxed AST recovery.";
+        if (s.includes("experience") || s.includes("intern") || s.includes("global")) return "At Global AI Technologies (Jan–June 2026), Avish analyzed 100,000+ transactions using Python & MySQL, isolating COD (84.4% return rate) & size-mismatch (37%) drivers, and built a Power BI dashboard projecting 7–11% return reduction.";
+        if (s.includes("skill") || s.includes("stack")) return "Languages: Python, TypeScript, C++, SQL. AI & Backend: FastAPI, LangGraph, RAG, Groq LLM, NestJS, Next.js, React, Node.js, PostgreSQL, DuckDB, ChromaDB, Redis, Docker, AWS S3, pytest.";
+        if (s.includes("collab")) return "Collab-Docs is a real-time Yjs CRDT workspace achieving ~327ms cross-continent sync and 98% lower PostgreSQL write overhead via 5s debounced saves and Redis Pub/Sub.";
+        return "Avish Jhalani (B.Tech CSE '26, 8.7 CGPA) is a Full-Stack & AI Systems Engineer. Ask specifically about ResolveDesk, PowerPilot AI, Collab-Docs, or his Global AI Technologies internship!";
+      }
+
+      function addMsg(text, isUser) {
+        var div = document.createElement("div");
+        div.className = isUser
+          ? "bg-dark-primary text-dark-on-primary border border-dark-outline rounded p-gutter-sm self-end max-w-md"
+          : "bg-dark-surface-container-lowest text-dark-on-surface border border-dark-outline rounded p-gutter-md self-start max-w-md";
+        var p = document.createElement("p");
+        p.className = "font-body text-body-md whitespace-pre-wrap";
+        p.textContent = text;
+        div.appendChild(p);
+        chatMessages.appendChild(div);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+        return p;
+      }
+
+      async function sendChatQuery(q) {
+        addMsg(q, true);
+        var botP = addMsg("Thinking...", false);
+        try {
+          var res = await fetch(API_CHAT_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ question: q, stream: true })
+          });
+          if (!res.ok) throw new Error("API status " + res.status);
+          var ct = res.headers.get("content-type") || "";
+          if (res.body && !ct.includes("application/json")) {
+            var reader = res.body.getReader();
+            var decoder = new TextDecoder("utf-8");
+            var acc = "";
+            botP.textContent = "";
+            while (true) {
+              var chunk = await reader.read();
+              if (chunk.done) break;
+              acc += decoder.decode(chunk.value, { stream: true });
+              botP.textContent = acc;
+              chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+          } else {
+            var data = await res.json();
+            botP.textContent = data.answer || getFallbackAnswer(q);
+          }
+        } catch (err) {
+          botP.textContent = getFallbackAnswer(q);
+        }
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }
+
+      if (chatForm) {
+        chatForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var val = chatInput.value.trim();
+          if (!val) return;
+          chatInput.value = "";
+          sendChatQuery(val);
+        });
+      }
+
+      document.querySelectorAll(".chat-chip").forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          sendChatQuery(chip.textContent.trim());
+        });
+      });
+
+      if (clearBtn) {
+        clearBtn.addEventListener("click", function () {
+          chatMessages.innerHTML = '<div class="bg-dark-surface-container-lowest border border-dark-outline rounded p-gutter-md"><p class="font-body text-body-md text-dark-on-surface">Chat reset! Ask me anything about Avish\'s projects, internship, or skills.</p></div>';
+        });
+      }
+
+      // Contact Form (Google Sheets Integration)
+      var contactForm = document.getElementById("contactForm");
+      var contactToast = document.getElementById("contactToast");
+      var GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbyfTufF4QXiG5Edx5esQNbbeJIYthPesbbwOH9GhhOoxttIYhBXSzWfeYd1KZz2eJPYtw/exec";
+      if (contactForm && contactToast) {
+        contactForm.addEventListener("submit", async function (e) {
+          e.preventDefault();
+          var fd = new FormData(contactForm);
+          var payload = {
+            name: fd.get("name") || "",
+            email: fd.get("email") || "",
+            subject: fd.get("subject") || "Portfolio Contact",
+            message: fd.get("message") || ""
+          };
+          try {
+            await fetch(GOOGLE_SHEET_URL, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload)
+            });
+          } catch (err) {
+            console.error("Sheet submission error:", err);
+          }
+          contactToast.hidden = false;
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

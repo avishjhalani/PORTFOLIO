@@ -69,7 +69,13 @@ def get_candidate_system_prompt(resume: Resume) -> str:
     - LeetCode: https://leetcode.com/avishjhalani
 
     FEATURED PROJECTS & LIVE DEMO URLS:
-    1. PowerPilot AI (Flagship Project):
+    1. ResolveDesk:
+       - GitHub Repository: https://github.com/avishjhalani
+       - Summary: Stateful multi-agent AI support workflow using LangGraph and Groq to route customer queries and refund claims, automating fast-track approvals under $50 while pausing high-value or high-risk requests for Human-in-the-Loop (HITL) supervisor review.
+       - Key Achievements: Implemented multimodal defect verification and policy Retrieval-Augmented Generation (RAG) using AWS S3, Gemini Vision, and ChromaDB. Developed and deployed a full-stack supervisor web console using FastAPI, React, TypeScript, and Docker, verified via a 10-case pytest end-to-end test suite (10/10 passing).
+       - Tech Stack: Python, LangGraph, FastAPI, Groq, Gemini Vision, ChromaDB, AWS S3, React, TypeScript, Docker
+
+    2. PowerPilot AI (Flagship Project):
        - Live Application: https://powerpilot-ai-y758.onrender.com/
        - GitHub Repository: https://github.com/avishjhalani/PowerPilot-AI
        - Summary: Autonomous agentic pipeline that ingests raw CSV/Parquet, cleans, models, and compiles Power BI dashboards end-to-end.
